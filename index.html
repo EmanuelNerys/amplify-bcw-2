@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Roteamento Route 53</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            max-width: 500px;
+            width: 100%;
+        }
+        h1 {
+            color: #232f3e; /* Cor padrão AWS */
+            margin-bottom: 10px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff9900; /* Laranja AWS */
+            color: white;
+            font-weight: bold;
+            border-radius: 20px;
+            margin-top: 15px;
+            font-size: 1.1em;
+        }
+        p {
+            color: #666;
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Validação de Infraestrutura</h1>
+        <p>Se você está vendo esta página, o apontamento do Route 53 respondeu com sucesso para o ambiente:</p>
+        
+        <div class="badge">AMBIENTE ATUAL (BEANSTALK)</div>
+    </div>
+
+</body>
+</html>
